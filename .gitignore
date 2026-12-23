@@ -1,0 +1,16 @@
+# Runs, ledgers and logs stay on this PC
+data/
+*.db
+*.db-*
+*.log
+config.json
+.env
+
+# Built program
+build/
+*.exe
+
+.venv/
+venv/
+__pycache__/
+*.pyc
